@@ -347,7 +347,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 0.55rem;
+      gap: 0.65rem;
     }
     a.cred-card {
       text-decoration: none;
@@ -361,13 +361,47 @@
       box-shadow: 0 8px 20px rgba(4, 12, 26, 0.35);
       text-decoration: none;
     }
+    .cred-top {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .cred-badge-wrap {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cred-badge-img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      display: block;
+    }
+    .cred-badge-fallback {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      color: var(--gold-bright);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.1;
+    }
     .cred-card h4 { font-size: 0.96rem; margin-bottom: 0.2rem; color: var(--ink); }
     .cred-card span { font-size: 0.84rem; color: var(--muted); display: block; }
     .cred-verify {
       display: inline-flex;
       align-items: center;
       gap: 0.28rem;
-      margin-top: 0.2rem;
+      margin-top: 0.1rem;
       font-size: 0.78rem;
       font-weight: 600;
       color: var(--gold-bright);
@@ -684,24 +718,42 @@
             <span>Madonna University, Nigeria</span>
           </div>
         </div>
-        <a class="cred-card" href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww.credly.com%2Fearner%2Fearned%2Fbadge%2F33a9a9be-824d-4d1e-9cf6-fc321c1bb40b&urlhash=CwUf&mt=JcK-i2NOY-e5_2MnTaG5Ldcc82p4Lb7tzJBDENPLHB9PGPp6DVXI6CglsdFwh5flTzsI58MRYZSr4V744S3zIAn3x_GeaIJXcSLgDHGyRSXkMtwaKGzq55FmqqXMr8-NK4TA_CmiJrgxA6LCwPRH4-NdK5ow71blgRgMuXNZjI-iAca3BM2M4w_NJns&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BG62D4iPyTNOwoQqyqjQTLQ%3D%3D" target="_blank" rel="noopener">
-          <div>
-            <h4>CompTIA CySA+</h4>
-            <span>Cybersecurity Analyst · Active</span>
+        <a class="cred-card" href="https://www.credly.com/badges/33a9a9be-824d-4d1e-9cf6-fc321c1bb40b/public_url" target="_blank" rel="noopener">
+          <div class="cred-top">
+            <div class="cred-badge-wrap">
+              <img class="cred-badge-img" src="cysa-badge.png" alt="CompTIA CySA+ Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="cred-badge-fallback" style="display:none;">CySA+</div>
+            </div>
+            <div>
+              <h4>CompTIA CySA+</h4>
+              <span>Cybersecurity Analyst · Active</span>
+            </div>
           </div>
           <div class="cred-verify">Show credential ↗</div>
         </a>
-        <a class="cred-card" href="https%3A%2F%2Fwww.credly.com%2Fbadges%2Fd3bb22ec-a839-4aba-a025-eed1ee823c43%2Flinked_in_profile&urlhash=sXI2&mt=-lz3tyUPOgGpP3wpDEggmQGPcVE9NR3QyL13OHyXxuPjpacLWz5ybRyhE85_4okNXzJPvX0kqD9TsmWpMacUPCYnM1eCHbW3XAhzWpyie3ZTXfo3BLnfpatx2Ofgx2X8tER3OO2a2Su55rRLGh2NAymFTx8aDBV7v9nRsOhZNN0kUHRxglrJnCuXD74&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BG62D4iPyTNOwoQqyqjQTLQ%3D%3D" target="_blank" rel="noopener">
-          <div>
-            <h4>CompTIA Security+ CE</h4>
-            <span>Security Foundations · Active</span>
+        <a class="cred-card" href="https://www.credly.com/badges/d3bb22ec-a839-4aba-a025-eed1ee823c43/public_url" target="_blank" rel="noopener">
+          <div class="cred-top">
+            <div class="cred-badge-wrap">
+              <img class="cred-badge-img" src="security-plus-badge.png" alt="CompTIA Security+ CE Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="cred-badge-fallback" style="display:none;">Sec+</div>
+            </div>
+            <div>
+              <h4>CompTIA Security+ CE</h4>
+              <span>Security Foundations · Active</span>
+            </div>
           </div>
           <div class="cred-verify">Show credential ↗</div>
         </a>
-        <a class="cred-card" href="https%3A%2F%2Fwww.credly.com%2Fbadges%2F59c565e9-cd24-4e79-a5e3-ea07f8ad0345%2Flinked_in_profile&urlhash=vu5d&mt=a51cHSPcZx6_QPfhC-dK_EIW2TVJRhhjLmMVZ-jTND5QTzXNdWdoKP97WHa6pjR4Rt8yaNRbnMA_oMzGyrb1RSfY05cnlNfFJof71-72VO3lhSAqnRCndWZfbN_gRI3iACierq1VhztfNf4FP4hTxOMtzws-IIyRgtnPowbr7wcqQOrw3aX6OX_Ft6I&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BG62D4iPyTNOwoQqyqjQTLQ%3D%3D" target="_blank" rel="noopener">
-          <div>
-            <h4>Google Cybersecurity Professional</h4>
-            <span>Certificate · Completed</span>
+        <a class="cred-card" href="https://www.credly.com/badges/59c565e9-cd24-4e79-a5e3-ea07f8ad0345/public_url" target="_blank" rel="noopener">
+          <div class="cred-top">
+            <div class="cred-badge-wrap">
+              <img class="cred-badge-img" src="google-cyber-badge.png" alt="Google Cybersecurity Badge" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="cred-badge-fallback" style="display:none;">Google</div>
+            </div>
+            <div>
+              <h4>Google Cybersecurity Professional</h4>
+              <span>Certificate · Completed</span>
+            </div>
           </div>
           <div class="cred-verify">Show credential ↗</div>
         </a>
